@@ -46,6 +46,16 @@ One day, Timmy and his friend Benny heard him. "Hi Benny. I is a boy. I want to 
 
 ---
 
+## Repository Structure
+
+```text
+stories260Krp2040/
+├── stories260Krp2040zero/
+│   ├── stories260Krp2040zero.ino   # Main Arduino inference engine, BPE tokenizer & dual-core runner
+│   └── stories260Kq4.h            # Prebuilt Q4_0 INT4 weights, FP32 scales/norms & 512-token vocab
+└── README.md                      # Documentation and setup guide
+```
+
 
 ---
 
