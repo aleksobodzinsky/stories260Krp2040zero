@@ -8,7 +8,7 @@ No external PSRAM, no SD card, and no Python setup needed-`stories260Kq4.h` is p
 
 ## Features
 * **Prebuilt & Ready to Flash:** Includes the pre-quantized `stories260Kq4.h` header (~148 KB) ready for direct compilation in Arduino IDE.
-* **100% In-SRAM Execution:** Packs all ~260K model parameters using 4-bit symmetric group quantization (`group_size = 32`, 2 weights per byte) alongside a **176-token `int16_t` KV cache** (~56 KB).
+* **100% In-SRAM Execution:** Packs all ~260K model parameters using 4-bit symmetric group quantization (`group_size = 32`, 2 weights per byte) alongside a **192-token `int16_t` KV cache** (~56 KB).
 * **Interactive BPE Prompting:** Type any story starter over USB Serial (`115200` baud) and the RP2040 encodes it on-device using the 512-token SentencePiece vocabulary.
 
 ---
